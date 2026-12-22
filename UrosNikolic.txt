@@ -1,0 +1,17 @@
+1. a) pristupa adresi na kojoj se nalazi a
+b) pristupa memorijskoj adresi na kojoj na koju p pokazuje i dodljuje joj vrednost a
+c)10
+d)20
+e)"10 20"
+
+2. Ram je mnogo brzi od flasha, ne cuva podatke kada se ugasi napajne. Flash se koristi za cuvanje podataka (OS, korisnicki podaci itd) dok je ram radna memorija koja se koristi da se u nju smestaju podaci koji trebaju programu tokom izvrsenja.
+
+3.D
+U
+S
+D
+H
+
+4.a)typedef sluzi da dodeli ime vec postojecem tipu podataka
+b)
+c)struct zauzima memoriju za svaki clan dok union zauzima samo za najveci clan
